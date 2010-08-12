@@ -1,3 +1,10 @@
+h3. version 0.3.0-SNAPSHOT (draft)
+
+* <code>channel.close()</code> method no longer called implicitly on disconnecting, because this is error prone. See updated examples.
+* Logging fix: enable filtering, previously due to misconfiguration this was hard to do.
+* Don't barf when a server sends more <code>CHANNEL_DATA</code> than announced. Now there is no exception in this case, but still only as much data as announced is consumed.
+* Client was still identifying as <code>SSHJ_0_1</code> -- changed to <code>SSHJ_0_3</code>
+
 h3. version 0.2.3
 
 * In 0.2.0 <code>DefaultModeGetter</code> along with setting permissions also started throwing an exception if it could not, and this was problematic on windows so the exception has been replaced with a log message.
