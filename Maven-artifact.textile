@@ -29,6 +29,6 @@ And a dependency like this:
 <dependency>
     <groupId>net.schmizz</groupId>
     <artifactId>sshj</artifactId>
-    <version>0.3.0-SNAPSHOT</artifactId>
+    <version>0.3.0-SNAPSHOT</version>
 </dependency>
 </pre>
