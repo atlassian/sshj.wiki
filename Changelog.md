@@ -1,0 +1,26 @@
+version 0.3.0-SNAPSHOT
+-----------------------
+
++ `channel.close()` method no longer called implicitly on disconnecting, because this is error prone. See updated examples.
++ Logging fix: enable filtering, previously due to misconfiguration this was hard to do.
++ Don't barf when a server sends more `CHANNEL_DATA` than announced. Now there is no exception in this case, but still only as much data as announced is consumed.
++ Client was still identifying as `SSHJ_0_1` -- changed to `SSHJ_0_3`.
++ Support for SFTP versions less than 3.
++ Host based authentication - see `net.schmizz.sshj.userauth.method.AuthHostbased` - pass an instance to `SSHClient.auth()` to use.
++ Various code cleanups.
+
+version 0.2.3
+--------------
+
++ In 0.2.0 `DefaultModeGetter` along with setting permissions also started throwing an exception if it could not, and this was problematic on windows so the exception has been replaced with a log message.
+
+version 0.2.0
+--------------
+
++ Now compiled with compiler source and target level = 6 -- JRE 6+ is required! Always was, just more explicit now.
++ New methods in `SFTPClient`: checking if a file/directory exists (`statExistence()` -- returns `null` on file not found); recursively create directories (`mkdirs()`).
++ Bug with SFTP directory listing being truncated fixed.
++ Timestamps and permissions are now preserved by default when transferring with SCP or SFTP. A bug which prevented even using the `ModeGetter` or `ModeSetter` interface for this purpose has been quashed.
++ `keyboard-interactive` authentication now supported. `SSHClient#authPassword()` attempts to use it as a fallback by default.
++ An interface has been introduced for observing progress of file transfers (`TransferListener`) which can be registered with any `FileTransfer` implementation (i.e. `SCPFileTransfer`; `SFTPFileTransfer`).
++ Various bugfixes and improvements.

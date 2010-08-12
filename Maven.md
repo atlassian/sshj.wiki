@@ -1,0 +1,80 @@
+Releases
+=========
+
+sshj releases are present in the central maven repository:
+
+```xml
+<dependency>
+    <groupId>net.schmizz</groupId>
+    <artifactId>sshj</artifactId>
+    <version>0.2.3</version>
+</dependency>
+```
+
+Snapshots
+==========
+
+You will need to add the sonatype remote repository if you don't have it:
+
+```xml
+<repositories>
+    <repository>
+        <id>sonatype</id>
+        <url>http://oss.sonatype.org/content/groups/public/</url>
+    </repository>
+</repositories>
+```
+
+And a dependency on a sshj snapshot: 
+
+```xml
+<dependency>
+    <groupId>net.schmizz</groupId>
+    <artifactId>sshj</artifactId>
+    <version>0.3.0-SNAPSHOT</version>
+</dependency>
+```
+
+Additional dependencies
+========================
+
+Required
+---------
+
+`slf4j-api` will get pulled in transitively, but you need to add a slf4j binding and the implementation for that binding. If you don't have strong preferences for some logging framework, try [[logback|http://logback.qos.ch]] which natively implements the slf4j api.
+
+```xml
+<dependency>
+    <groupId>ch.qos.logback</groupId>
+    <artifactId>logback-core</artifactId>
+    <version>0.9.24</version>
+</dependency>
+<dependency>
+    <groupId>ch.qos.logback</groupId>
+    <artifactId>logback-classic</artifactId>
+    <version>0.9.24</version>
+</dependency>
+```
+
+Optional
+---------
+
+Throw in BouncyCastle to be able to read in openssh key files and generally get better crypto.
+
+```xml
+<dependency>
+    <groupId>org.bouncycastle</groupId>
+    <artifactId>bcprov-jdk16</artifactId>
+    <version>1.45</version>
+</dependency>
+```
+
+jzlib if you intend to use zlib compression.
+
+```xml
+<dependency>
+    <groupId>com.jcraft</groupId>
+    <artifactId>jzlib</artifactId>
+    <version>1.0.7</version>
+</dependency>
+```
