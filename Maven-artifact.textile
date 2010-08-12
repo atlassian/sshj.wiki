@@ -1,0 +1,7 @@
+<pre>
+<dependency>
+    <groupId>net.schmizz</groupId>
+    <artifactId>sshj</artifactId>
+    <version>0.1.1</artifactId>
+</dependency>
+</pre>
