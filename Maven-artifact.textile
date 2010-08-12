@@ -2,6 +2,6 @@
 <dependency>
     <groupId>net.schmizz</groupId>
     <artifactId>sshj</artifactId>
-    <version>0.1.1</artifactId>
+    <version>0.2.0</artifactId>
 </dependency>
 </pre>
