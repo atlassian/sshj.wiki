@@ -17,7 +17,7 @@ Frequently Asked Questions
 
 +	**Android support**
 	
-	sshj works on Android 2.3+, with a slightly different [Config](https://github.com/shikhar/sshj/commit/c46dc913e8858d0164e0bf27a8e5b888dbb86740).
+	sshj works on Android 2.3+, with a slightly different [Config](https://github.com/shikhar/sshj/blob/master/src/main/java/net/schmizz/sshj/AndroidConfig.java).
 
 +	**I/O with Channels**
 	
