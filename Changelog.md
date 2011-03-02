@@ -1,3 +1,12 @@
+version 0.3.1-SNAPSHOT
+-----------------------
+
++ stderr `ChannelInputStream` gets correctly notified of errors e.g. at the transport layer.
++ Added a `channel.join(timeout)` variant.
++ An alternate `AndroidConfig` to initialize `SSHClient` with on Android 2.3+ was added, which uses `JCERandom` instead of `BouncyCastleRandom`.
++ In SCP upload, detect when destination directory does not exist. This was previously detected as a warning (well, technically it is sent as one...) but should truly be an error. All SCP 'warnings' now treated as errors.
++ Bug with `StatefulSFTPClient#put` fixed - was doing a get instead of a put!
+
 version 0.3.0
 -----------------------
 
