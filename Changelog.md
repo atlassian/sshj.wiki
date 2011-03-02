@@ -1,4 +1,4 @@
-version 0.3.1-SNAPSHOT
+version 0.3.1
 -----------------------
 
 + stderr `ChannelInputStream` gets correctly notified of errors e.g. at the transport layer.
