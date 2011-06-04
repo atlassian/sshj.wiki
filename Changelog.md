@@ -1,7 +1,13 @@
 version 0.4.0-SNAPSHOT
 -----------------------
 
-+ TODO
++ `DisconnectListener` -- possible to register a callback.
++ `FileTransfer` interface refactored. Local source and destination paths can be any implementation of `LocalSourceFile` and `LocalDestFile`, respectively.
++ Bug in case of SCP remote path having spaces fixed.
++ Deprecated `Command#getOutputAsString()` and `Command#getErrorAsString()` -- recommend using `IOUtils#pipeStream(..)` instead.
++ `StreamCopier` interface updated, now uses builder pattern. `start()` to spawn, `copy()` to do it in current thread and block.
++ Possible to specify an alternate path separator (for Windows SFTP servers).
++ Several internal refactorings that make the library much better... 
 
 version 0.3.1
 -----------------------
