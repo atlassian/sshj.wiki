@@ -1,3 +1,9 @@
+version 0.4.1
+---------------
+
++ Fix for GH-18 (intermittent key exchange failures).
++ Support for public key authentication from strings.
+
 version 0.4.0
 -----------------------
 
