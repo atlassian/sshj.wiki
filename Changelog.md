@@ -1,8 +1,8 @@
 version 0.6.0
 --------------
 
-+ GH-28: `StatefulSFTPClient` doesn't cwdify all commands.
 + GH-27: Fixed deadlock condition in `AbstractChannel`.
++ GH-28: `StatefulSFTPClient` doesn't cwdify all commands.
 + GH-31: Fixed bug in SFTP `FileMode` for AIX/Unix directory mask.
 + GH-34: The option to use an 'upload filter' is back in `SCPUploadClient`.
 
