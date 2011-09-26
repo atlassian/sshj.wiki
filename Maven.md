@@ -35,7 +35,7 @@ And a dependency on a sshj snapshot:
 <dependency>
     <groupId>net.schmizz</groupId>
     <artifactId>sshj</artifactId>
-    <version>0.5.1-SNAPSHOT</version>
+    <version>0.6.1-SNAPSHOT</version>
 </dependency>
 ```
 
