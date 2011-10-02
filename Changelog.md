@@ -1,3 +1,8 @@
+version 0.6.1
+--------------
+
++ GH-36: Race condition in `AbstractChannel` channel requests (0.6.0 regression).
+
 version 0.6.0
 --------------
 
