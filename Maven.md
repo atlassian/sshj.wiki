@@ -12,7 +12,7 @@ sshj releases are present in the central maven repository:
 <dependency>
     <groupId>net.schmizz</groupId>
     <artifactId>sshj</artifactId>
-    <version>0.6.0</version>
+    <version>0.6.1</version>
 </dependency>
 ```
 
@@ -35,7 +35,7 @@ And a dependency on a sshj snapshot:
 <dependency>
     <groupId>net.schmizz</groupId>
     <artifactId>sshj</artifactId>
-    <version>0.6.1-SNAPSHOT</version>
+    <version>0.6.2-SNAPSHOT</version>
 </dependency>
 ```
 
