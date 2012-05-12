@@ -1,5 +1,5 @@
-version 0.8.0-SNAPSHOT
------------------------
+version 0.8.0
+--------------
 
 + Make `sshClient.disconnect()` no-op if already disconnected / never connected (GH-67).
 + Set default tty to vt100.
