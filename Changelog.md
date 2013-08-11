@@ -6,7 +6,8 @@ TODO
 version 0.8.1
 --------------
 
-TODO
++ Made logs less chatty by changing some info logging to be debug logging (GH-80)
++ Regex pattern matching for password prompt in `PasswordResponseProvider` (GH-77)
 
 version 0.8.0
 --------------
