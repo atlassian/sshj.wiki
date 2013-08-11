@@ -4,7 +4,7 @@ version 0.9.0-SNAPSHOT
 + Throw `IllegalStateException` for sanity-checking instead of assert statements inside `SSHClient` (GH-89)
 + Use debug rather than info logging when failing to load keys from a location in `sshClient.authPublickey(user, locations...)` (GH-84)
 + Possibility of `ArrayIndexOutOfBoundsException` on `channelOutputStream.write()` (GH-99, GH-104)
-+ Add 'unconfirmed writes' feature to `RemoteFileOutputStream`, allowing for major speedups in SFTP upload. (0d52441f01fd0f0cde22686d3cd0ec8ececb7019, GH-97)
++ Add 'unconfirmed writes' feature to `RemoteFileOutputStream`, allowing for major speedups in SFTP upload. (GH-97)
 + We were missing a socket flush during the initial SSH banner exchange.
 + Transport/Connection/SFTP layer timeout methods are now millisecond granularity. `getTimeout()`/`setTimeout()` are called `getTimeoutMs()`/`setTimeoutMs()` respectively.
 + Simplified the `UserAuth.authenticate(..)` interface by making it one-method-at-time, with the trial and error business happening in `SSHClient`.
