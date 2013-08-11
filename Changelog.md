@@ -11,6 +11,7 @@ version 0.9.0-SNAPSHOT
 + Added `userAuth.getAllowedMethods()` (GH-106)
 + `StatefulSFTPClient.cd()` should not update internal cwd state if stat fails (GH-90)
 + Potential visibility issue on some channel request info received from server like exit status (GH-114)
++ dependency version updates
 
 version 0.8.1
 --------------
