@@ -7,7 +7,9 @@ version 0.9.0-SNAPSHOT
 + We were missing a socket flush during the initial SSH banner exchange.
 + Connection and transport layer timeout methods are now millisecond granularity. `getTimeout()`/`setTimeout()` are called `getTimeoutMs()`/`setTimeoutMs()` respectively.
 + Visibility issue on some channel request info received from server like exit status (GH-114)
-
++ `StatefulSFTPClient.cd()` should not update internal cwd state if stat fails (GH-90)
++ Simplified the `UserAuth.authenticate(..)` interface by making it one-method-at-time, with the trial and error business happening in `SSHClient`.
++ Added `userAuth. getAllowedMethods()` (GH-106)
 
 version 0.8.1
 --------------
